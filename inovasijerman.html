@@ -34,6 +34,10 @@
             margin: 40px 0;
         }
     </style>
+
+<!-- AD_INJECTED_V1 -->
+<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
+
 </head>
 <body>
     <div class="container">
@@ -12165,8 +12169,10 @@ Article Series: Agentic AI Architecture</p>
 <p>Article by: Subash Natarajan and Ahilan Ponnusamy</p>
 <p>Finally, Rafał Gancarz wraps up the eMag's overarching topic by examining how agentic AI architecture, as a new generation of software architecture, will change the IT industry as we know it today. Rafał connects the dots and covers a broad range of areas and architectural aspects that will need to adapt to address the challenges posed by agentic AI.</p>
 <p>Automated code transformation at scale. Fix vulnerabilities, migrate frameworks, and modernize legacy code across every repo. Try Moderne Free.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -14011,8 +14017,10 @@ Distributed Spring Batch Without a Message Broker</p>
 <p>Removing the broker from distributed Spring Batch does not delete a requirement so much as move it into SQL. The same four questions a broker answers implicitly (sizing, coordination, single ownership, and node failure) get explicit answers: a live-node count feeding the partitioner, a per-job master with no standing coordinator, compare-and-set lifecycle transitions, and a two-phase heartbeat failover. The payoff is horizontal scaling and automatic recovery with nothing in the stack beyond the database Spring Batch already required.</p>
 <p>The database is already there and is put to work for the common case where a broker would only add moving parts. The database has a real ceiling. Knowing where that ceiling sits is most useful. The takeaway is that a relational database used as a coordination plane is enough to run correct, fault-tolerant distributed batches for the many teams whose scale never demanded a broker.</p>
 <p>The design described here is drawn from spring-batch-db-cluster-partitioning, an open-source framework the author built and maintains, which was peer-reviewed and published in the Journal of Open Source Software. It is the worked example because it is the implementation the author knows in full detail; the patterns transfer whether a reader adopts it or builds their own. The full multi-database schemas, code, and a runnable multi-node example are available in the open-source repository.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -14823,8 +14831,10 @@ Cilium 1.20 Expands Gateway API and Opens eBPF Datapath for Kubernetes</p>
 <p>The fourth main area is ztunnel, the per-node proxy introduced in Cilium 1.19 for sidecarless mutual TLS. Version 1.20 adds a choice between an internal certificate authority and SPIRE-issued workload identities, together with Prometheus metrics for enrolment and connection health. Ztunnel holds a new connection while it establishes TLS 1.3 over an HBONE tunnel, avoiding the first-packet loss possible with Cilium's older mutual-authentication design and encrypting supported TCP traffic between pods on the same node.</p>
 <p>This has parallels with Istio's ambient mode, and the Cilium implementation builds on the ztunnel project originally created for Istio. Cilium's ztunnel remains beta, while its older Mutual Authentication feature is now deprecated. Operators considering an upgrade should also consult the 1.20 release notes, which identify possible action for users of legacy Mutual Authentication, Kafka-aware policies, Envoy Go extensions, custom CNI configuration and several deprecated APIs.</p>
 <p>Presented by: Martin Reynolds - Field CTO at Harness, and Barani Mohandoss - Director, Cloud Governance, FinOps & E-Tools at Trimble</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -15727,23 +15737,29 @@ Microsoft Previews dotnetup: Toolchain Manager for .NET SDKs and Runtimes</p>
 									2
 									min read</p>
 <p>Microsoft has released a public preview of dotnetup, a cross-platform toolchain manager that installs, updates, and removes .NET SDKs and runtimes inside the user's account rather than a system-managed directory. As reported on the .NET Blog, the tool was announced on October 15 by Chet Husk, program manager for the .NET SDK, and follows the model of rustup and nvm.
-
+
+
 According to the documentation, commands and behavior may change between preview releases, and production machines should keep using the installers, package managers, or Visual Studio.</p>
 <p>The design, as described in the announcement, tracks intent instead of versions. A developer asks for a channel such as latest, lts, preview, daily, a major like 10, a minor like 10.0, or a feature band like 10.0.1xx, and dotnetup resolves it to a release. Exact versions, as the post notes, stay pinned during updates.
-
+
+
 Several requirements can share one managed installation, and the tool reads the nearest global.json so team builds stay deterministic. Furthermore, according to the docs, files live under the user's local data directory on Windows, macOS, and Linux, and dotnetup never writes to Program Files\dotnet or /usr/share/dotnet.</p>
 <p>Installation uses a bootstrap script fetched from aka.ms with curl or irm. As described in the docs, it places the binary in ~/.dotnetup after checking its SHA-512 checksum, and dotnetup init then installs the latest stable SDK and configures the shell. The docs list three access modes: none runs .NET through dotnetup dotnet without touching the environment, shell edits the shell profile, and everywhere, the Windows-only default, changes the system PATH and needs elevation.
-
+
+
 The docs also warn that everywhere mode takes precedence over machine-wide copies, including the one Visual Studio installs, so projects needing an SDK dotnetup has not installed fail to build. To avoid that, setup reportedly offers to migrate existing machine-wide installs.</p>
 <p>As reported, monthly servicing becomes a single dotnetup update, which re-resolves every tracked channel and installs the newest matching versions. Individual runtimes can be targeted, for example dotnetup runtime install aspnetcore@10.0, and the docs list the SDK, .NET runtime, ASP.NET Core runtime, and Windows Desktop runtime as supported components. After an update, as stated in the post, dotnetup removes any component no remaining requirement needs, and sdk uninstall or runtime uninstall trigger the same cleanup.</p>
 <p>Moreover, preview and daily builds install side by side through dotnetup sdk install preview or dotnetup runtime install daily, although the docs note that daily builds are not code-signed. dotnetup self update refreshes the tool itself. Over the dotnet-install scripts, the post claims tracking of installed components, signature and checksum validation, faster multi-version installs, and one CLI surface on every platform. The stated roadmap includes admin-level installs on Windows, replacing the script-based parts of the GitHub Actions and Azure DevOps tasks, and agent skills so AI assistants reach for the tool by default.</p>
 <p>Meanwhile, on r/dotnet, one developer with months of use praised the simpler Linux setup, but the top comment asked why anyone would pick dotnetup over mise, which several already use.
-
+
+
 Others criticized the curl-to-shell bootstrap, asked for winget, apt, or Homebrew packages, noted that Visual Studio does not see dotnetup installs, and wanted dotnet-ef and other CLI tools managed too. In reply on the blog, Husk stated that packages are planned after user validation.</p>
 <p>For interested readers, full documentation, including the command reference and telemetry details, is available on Microsoft Learn, and feedback goes to the dotnetup category of the dotnet/sdk GitHub discussions.</p>
 <p>Equal Experts helps organizations harness AI, modernize technology, and build better software through expert engineering, collaboration, and innovative delivery practices. Learn more.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -16524,8 +16540,10 @@ TornadoVM 7 Enables GPU-Native Workloads From Java Applications</p>
 <p>Both TornadoVM and jitLLM are being commercialized through Beestream.ai, a spin-off founded by the TornadoVM team.</p>
 <p>Further details can be found on the TornadoVM site, and also in recent videos from Devoxx Belgium, including: "Tap into the NVIDIA Ecosystem from Java with TornadoVM's Hybrid API".</p>
 <p>Equal Experts helps organizations harness AI, modernize technology, and build better software through expert engineering, collaboration, and innovative delivery practices. Learn more.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -18275,7 +18293,8 @@ Presentations
 Beyond the Prototype: Scaling Framework Agnostic AI Agent Infrastructure with Ray</p>
 <p>The speakers discuss transitioning AI agents from local FastAPI prototypes to resilient production systems on Kubernetes using Ray. They share operational insights on RayCluster topology, stateful memory handling, auto-scaling on dynamic traffic, and robust control plane designs, while highlighting critical guardrails, multi-region setups, and LLM-as-a-judge evaluation pipelines.</p>
 <p>Deepak Mohanakumar Chandramouli is a Senior ML Engineering Leader at Apple with over 20 years of experience in distributed systems and scalable data/compute/ML infrastructure. Bhumik Vinodkumar Thakkar is a Senior Software Engineer at Apple, expert in artificial intelligence and large-scale distributed systems.</p>
-<p>QCon AI is a practitioner-led event focused entirely on the engineering discipline required to scale these workloads safely. It provides direct
+<p>QCon AI is a practitioner-led event focused entirely on the engineering discipline required to scale these workloads safely. It provides direct
+
 access to the architectural playbooks and failure metrics that peer organizations use in production.</p>
 <p>Presented by: Martin Reynolds - Field CTO at Harness, and Barani Mohandoss - Director, Cloud Governance, FinOps & E-Tools at Trimble</p>
 <p>Presented by: David Iparraguirre - Senior Product Marketing Manager at Datadog, and Jessica Yang - Product Manager at Datadog</p>
@@ -20316,8 +20335,10 @@ Pinterest Uses Event Time Watermarks to Finalize Petabyte Scale Data Partitions<
 <p>The streaming vs batch tradeoff framing is what makes this land. Getting freshness without losing the guarantees batch gave us is the core challenge.</p>
 <p>Pinterest implemented the mechanism using extensibility points in its Flink-to-Iceberg sink. Accumulators collect record statistics, while commit processors execute finalization logic around Iceberg commits. Separately, an Apache Iceberg issue discusses extending IcebergSink for downstream integrations, including custom committable metadata such as watermark information.</p>
 <p>Automated code transformation at scale. Fix vulnerabilities, migrate frameworks, and modernize legacy code across every repo. Try Moderne Free.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -21315,10 +21336,13 @@ JEP 543 Finalizes Structured Concurrency in JDK 28, Ending Seven Preview Rounds<
 <p>One detail is deliberately left open: if several subtasks fail at once, the API does not say which failure join() reports. Viktor Klang raised the question during code review, and Alan Bateman, the JEP's owner at Oracle, reworded the Javadoc so it promises only that the exception comes from a failed subtask.</p>
 <p>For teams on JDK 27, moving to the final API is a build change, not a code change. The finalization commit only removes the preview annotations and changes no method signatures, so teams can drop --enable-preview from javac, test runners, and launch scripts, then recompile on a JDK 28 early-access build that includes the change. JDK 28 is scheduled for general availability in March 2027.</p>
 <p>The bigger shift is for library and framework maintainers, who can now build on structured concurrency without forcing preview flags on their users. The velo/structured-concurrency project already backports the JEP 543 API to JDK 25 and ships migration recipes for moving to the JDK classes after an upgrade.</p>
-<p>PostgreSQL Built for Time-Series Scale
+<p>PostgreSQL Built for Time-Series Scale
+
 Handle massive time-series data with PostgreSQL, without sacrificing performance. Discover how Tiger Data delivers high-speed ingest, fast queries, and scalable storage. Learn More.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -22281,13 +22305,15 @@ From Microservices to Agents: the Next Evolution of Distributed Systems</p>
 									min read</p>
 <p>Over the past decade, microservices have reshaped how large-scale software systems are designed and operated. They enabled teams to decompose monoliths into independently deployable services, scale ownership boundaries, and evolve systems incrementally. For many organizations, microservices became the dominant model for building distributed systems at scale.</p>
 <p>At their core, microservices solved a fundamental problem: how to decompose functionality across services and teams in a way that supports independent evolution while maintaining system reliability. They introduced explicit service boundaries, well-defined APIs, and predictable execution flows.</p>
-<p>PostgreSQL Built for Time-Series Scale
+<p>PostgreSQL Built for Time-Series Scale
+
 Handle massive time-series data with PostgreSQL, without sacrificing performance. Discover how Tiger Data delivers high-speed ingest, fast queries, and scalable storage. Learn More.</p>
 <p>A new architectural shift is now emerging, driven by advances in large language models (LLMs) and reasoning systems. Rather than focusing on decomposing functionality, this new paradigm focuses on decomposing decisions. Systems are beginning to move from static orchestration models toward adaptive, runtime decision-making systems. This is the foundation of what is increasingly referred to as agentic AI.</p>
 <p>Agentic systems differ from traditional services in a fundamental way. Instead of executing predefined logic, they dynamically determine which actions to take, which tools to use, and how to sequence multi-step reasoning processes. Execution is no longer fully specified at design time; it emerges at runtime based on context, goals, and intermediate outcomes.</p>
 <p>This shift introduces new capabilities. Systems can become more adaptive, more context-aware, and better able to handle ambiguous or evolving inputs. At the same time, it introduces new forms of complexity that are not well addressed by traditional distributed systems thinking.</p>
 <p>The goal of this article is to explore this transition in depth: how agentic AI architectures differ from microservices, what architectural patterns are emerging, what failure modes we are beginning to observe in production systems, and how observability and reliability practices must evolve. The discussion is grounded in experience operating large-scale distributed systems in domains such as search, recommendation, and serving infrastructure.</p>
-<p>Figure 1: Execution Model: Microservices vs Agentic Systems
+<p>Figure 1: Execution Model: Microservices vs Agentic Systems
+
 (Source: created by the author with OpenAI ChatGPT)</p>
 <p>[Click here to expand image above to full-size]</p>
 <p>Microservices architecture introduced a clear model for structuring distributed systems. Instead of a single monolithic application, systems were decomposed into services aligned with business capabilities. Each service owned a bounded context — a clearly defined domain of responsibility and data ownership — communicated via APIs, and could evolve independently.</p>
@@ -22297,7 +22323,8 @@ Handle massive time-series data with PostgreSQL, without sacrificing performance
 <p>This represents a shift from service decomposition to decision decomposition. Rather than distributing functionality across services, systems distribute reasoning across components that participate in a dynamic decision loop.</p>
 <p>In practice, this means that execution is no longer a fixed pipeline but an adaptive process. A system may choose different candidate sources depending on context, dynamically adjust ranking strategies, or re-evaluate outputs based on intermediate results. The structure of execution becomes contingent on both input and evolving system state.</p>
 <p>This change has profound implications for how we reason about distributed systems. It introduces flexibility but also reduces predictability. It replaces static workflows with dynamic reasoning paths, which are inherently more difficult to trace and debug.</p>
-<p>Figure 2: Agentic System Architecture
+<p>Figure 2: Agentic System Architecture
+
 (Source: created by the author with OpenAI ChatGPT)</p>
 <p>[Click here to expand image above to full-size]</p>
 <p>Agentic systems differ from traditional distributed systems in three key dimensions: control flow, state management, and failure semantics.</p>
@@ -22313,9 +22340,11 @@ Handle massive time-series data with PostgreSQL, without sacrificing performance
 <p>A third pattern is the integration of evaluation directly into execution loops. Instead of treating evaluation as an offline process, systems increasingly evaluate outputs during runtime. Based on evaluation results, systems may dynamically refine, retry, or adjust strategies.</p>
 <p>This introduces feedback loops into execution, enabling more adaptive behavior. However, it also requires careful control to avoid excessive retries or runaway execution cycles. Constraints such as latency budgets, iteration limits, and confidence thresholds become essential for maintaining system stability.</p>
 <p>A further emerging pattern is the introduction of tool abstraction layers. As agents interact with a growing number of services and APIs, teams are creating standardized interfaces for tool use. These abstraction layers decouple agent reasoning from underlying service implementations and provide a consistent mechanism for capability discovery and invocation.</p>
-<p>Over time, this abstraction layer begins to resemble a platform for capabilities rather than a collection of individual services. It becomes a critical enabler for scaling agentic systems across teams and domains.
+<p>Over time, this abstraction layer begins to resemble a platform for capabilities rather than a collection of individual services. It becomes a critical enabler for scaling agentic systems across teams and domains.
+
 Across these patterns, a consistent theme emerges: complexity is shifting from service orchestration to decision orchestration. Systems are no longer primarily concerned with how services interact, but with how decisions are made, evaluated, and adapted over time.</p>
-<p>Figure 3: Silent Failure Modes in Agentic Systems
+<p>Figure 3: Silent Failure Modes in Agentic Systems
+
 (Source: created by the author with OpenAI ChatGPT)</p>
 <p>[Click here to expand image above to full-size]</p>
 <p>Agentic systems introduce new failure modes that differ significantly from those observed in traditional distributed architectures. While microservices typically fail due to latency, availability issues, or data inconsistencies, agentic systems often fail due to degraded decision quality.</p>
@@ -22341,8 +22370,10 @@ Across these patterns, a consistent theme emerges: complexity is shifting from s
 <p>The most important implication is that distributed systems are no longer only about orchestrating services. They are increasingly about orchestrating decisions. This requires extending established principles of distributed systems engineering to a new layer of abstraction.</p>
 <p>As organizations adopt agentic architectures, success will depend on combining flexibility with discipline. The same principles that enabled microservices to scale—clear boundaries, observability, reliability engineering, and platform thinking—will be essential in this new paradigm.</p>
 <p>We are still early in this transition. However, the direction is becoming clear. Distributed systems are evolving from systems that execute workflows to systems that make decisions. Understanding and shaping this shift will define the next generation of large-scale software architecture.</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -23326,7 +23357,8 @@ Podcasts
 The Future of Web Apps: Will AI Agents Generate UIs on the Fly?</p>
 <p>Rachel Lee Nabors, former React core team member, dives into the architecture and philosophy behind local-first applications, exploring how small language models (SLMs) running directly on-device can deliver privacy-focused, low-latency, and cost-effective alternatives to cloud-hosted LLM wrappers. Rachel shares key insights on evaluating models with golden datasets and leveraging client-side AI for moderation and social content aggregation.</p>
 <p>The discussion also looks ahead to the future of web and application architectures in an AI-driven ecosystem. From the potential rise of OS-level personal agents and dynamic UI rendering standards like A2UI, to the evolving skill set required of software engineers.</p>
-<p>Find the bugs your tests miss.
+<p>Find the bugs your tests miss.
+
 Antithesis uses deterministic simulation to explore thousands of failure scenarios, uncovering hard-to-reproduce bugs before they reach production. See how it works.</p>
 <p>Olimpiu Pop: Hello everybody. I'm Olimpiu Pop and I have in front of me Rachel Lee Nabors. They are quite a creative person. They did a bunch of comics, I think, right? And also, they were involved with React and React Native frameworks. And because I don't know how to put it in a better light, Rachel Lee, can you please introduce yourself?</p>
 <p>Rachel Lee Nabors: Thank you so much for the introduction. Yes, you may remember me from my pandemic babies, the react.dev and reactnative.dev portals. I worked on the React team for the pandemic. I've worked for FAANG on browsers for many years and with the W3C on web standards. But before all of that, I used to make comic books for teenage girls. I was one of the first web cartoonists that had their own personal website and mailing list, et cetera. So, I take my inspiration from Japanese comics and anime to this day. You can still find me illustrating my own slides and creating mascots for the different open source projects I work on.</p>
@@ -23334,7 +23366,8 @@ Antithesis uses deterministic simulation to explore thousands of failure scenari
 <p>Rachel Lee Nabors: Oh, yes. I used to be really big on developer advocacy. When I moved to London, I was a developer experience consultant for lots of startups and AI in the Bay Area, but I've always wanted to get back into engineering. And finally, I found a project that inspired me to return to building again. And it's Mima, that's M-I-M-A. You can find it at mima.social. It is the client I've always wanted for managing all of my social and news connections. I don't know about you, but you can't do business in tech without being on X and LinkedIn and probably also Bluesky and Mastodon, depending on where your friends are. If you've got friends and data, you probably need to be on Bluesky.</p>
 <p>If you got friends in open source, you got to be on Mastodon. I don't have time to check all of those different apps every day. And every one of them is like, "Oh my God, you got to spend all your time here on X. What are you doing posting links to other websites? How dare you?" They are very protective of their little circles, their bubbles. Problem is you stay in one of those bubbles, you only hear from people in that bubble. If you only listen to X, you'd think that everyone's using coding agents, but there are so many grads coming out these days that they've never touched Claude for coding. So, there's a whole world that you don't experience.</p>
 <p>I built this to make it possible for me to exist and to see things coming in from any social network I wanted to connect to. So, I can repost something from X to Bluesky. It forms a local graph of all of my social connections, everything I've been saying, and it uses native web APIs under the hood. So, there's nothing particularly magical happening there. It's the browser I always wanted because for me, all of the big leaps I've made forward in my life in terms of career, understanding, et cetera, they all came through these social networks. But over the years, social networks have become harder and harder to access from outside the bubbles.</p>
-<p>So, I started building Mima to solve my own problem, which was I just wanted to see what everyone was saying in one place and be able to reply from one place. And it's turned into its own little local app. It's got little local models on it to make the experience better. It's all privacy first and local first, which was kind of on purpose, kind of by accident. The truth is I just don't want to have servers with your personal information on it. The last thing I want is to have various countries come in and be in like, "Hey, we need all the DMs from user X, Y, Z." And me being like, "What? Oh, no."
+<p>So, I started building Mima to solve my own problem, which was I just wanted to see what everyone was saying in one place and be able to reply from one place. And it's turned into its own little local app. It's got little local models on it to make the experience better. It's all privacy first and local first, which was kind of on purpose, kind of by accident. The truth is I just don't want to have servers with your personal information on it. The last thing I want is to have various countries come in and be in like, "Hey, we need all the DMs from user X, Y, Z." And me being like, "What? Oh, no."
+
 So, I have no interest in owning other people's information. So, that's how it ended up starting. And yes, I'm actually going to be in San Francisco doing a little pop-up soft launch for Mima next week. It's really exciting.</p>
 <p>Olimpiu Pop: Okay. Good luck with that. We are just curious about the technical details because you mentioned that you are part of the React crew and did a bunch of stuff. So, I'm curious about what were the choices you've made while building it, because you did mention also models and rather than having an L in front of the large language model, you have an S. So, guide us through the decisions, the technical decision you've made.</p>
 <p>Rachel Lee Nabors: I have been following along with the evolution of LLMs since GPT-3. One of the things I've noticed, especially in hackathon scenes, because developer experience consulting is like my bread and butter. So, I go to a lot of hackathons, I see what people are building, and I noticed a lot of what people started to build as soon as LLMs became API accessible was a wrapper. It's an app that takes everything the user gives it, sends it over to someone else's server somewhere where they do God knows what with that information, probably train your competitors model, and then they send you back a response.</p>
@@ -23414,8 +23447,10 @@ So, I have no interest in owning other people's information. So, that's how it e
 <p>Future Cybersecurity: Hardware Memory Safety, Automated Governance and Post-Quantum Cryptography</p>
 <p>The AI Revolution Fails without Psychological Safety for Developers: a Conversation with Erin Doyle</p>
 <p>The Future of AI: from Enterprise Adoption to Open Source Sovereignty</p>
-<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
-        
+<p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
+
+        
+
 			View an example</p>
 <p>A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers.
 		
@@ -27044,7 +27079,8 @@ which is why for the final version I demoed for a grade used the real multiplica
 <p>Tools in the experiment. ChatGPT (model set to "Auto", free account, Temporary Chat) wrote the implementation. A fresh Claude sub-session applied the mutation. I also installed Gemini CLI, but its login no longer works for personal accounts, so it played no part in the results.</p>
 <p>I designed the benchmark and I ran it myself.  I did not receive payment, credits, or early access from any company named here. I used free tiers only. The only data is my single run. No other developers took part, and I do not combine the results into one score.</p>
 <p>All diagrams in this article, including the featured image, were created by the author. The featured image was generated with Google Gemini.</p>
-<p>I’m Emmimal P Alexander, an independent AI engineer and technical writer specializing in practical deep learning, neuro-symbolic systems, and model reliability. I am the author of Neural Networks and Deep Learning with Python: A Practical Approach (2024).
+<p>I’m Emmimal P Alexander, an independent AI engineer and technical writer specializing in practical deep learning, neuro-symbolic systems, and model reliability. I am the author of Neural Networks and Deep Learning with Python: A Practical Approach (2024).
+
 Beyond my work here on TDS, I document my latest reproducible experiments, raw PyTorch implementations, and deep-dives into AI trustworthiness at emitechlogic.com. Connect with me there for full codebases or on LinkedIn and GitHub.</p>
 <p>Towards Data Science is a community publication. Submit your insights to reach our global audience and earn through the TDS Author Payment Program.</p>
 <p>A deep dive on a powerful and popular algorithm</p>
